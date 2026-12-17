@@ -1,1 +1,0 @@
-My beautiful mini Golden Doodle.
